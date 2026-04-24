@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>KOVAC | Enterprise Digital Maturity Platform</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Space+Mono:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- BACKGROUND GRID -->
+<div class="bg-grid" aria-hidden="true"></div>
+<div class="bg-glow" aria-hidden="true"></div>
+
+<!-- HEADER -->
+<header>
+  <div class="logo-wrap">
+    <div class="logo-icon">
+      <img src="logo.png" alt="KOVAC Logo" id="headerLogo" class="header-logo">
+      <div id="pulseRings" class="pulse-rings" aria-hidden="true">
+        <div class="ring ring1"></div>
+        <div class="ring ring2"></div>
+        <div class="ring ring3"></div>
+      </div>
+    </div>
+    <span class="logo-text">KOVAC</span>
+  </div>
+  <nav>
+    <a href="#overview">Overview</a>
+    <a href="#technologies">Technologies</a>
+    <a href="#assessment">Assessment</a>
+    <a href="#simulator">Simulator</a>
+    <a href="#roadmap">Roadmap</a>
+  </nav>
+  <button class="cta-header" onclick="scrollAssessment()">Start Assessment</button>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-badge">AI-Powered Maturity Analysis</div>
+  <h1>Measure Your Digital<br><span class="accent">Supply Chain</span><br>Maturity</h1>
+  <p>KOVAC uses advanced AI to evaluate your organization's digital transformation level across 5 key dimensions — and delivers a personalized strategic roadmap.</p>
+  <div class="hero-actions">
+    <button class="btn-primary" onclick="scrollAssessment()">
+      <span>Start Free Analysis</span>
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+    </button>
+    <button class="btn-ghost" onclick="document.getElementById('overview').scrollIntoView({behavior:'smooth'})">Learn More</button>
+  </div>
+  <div class="hero-stats">
+    <div class="stat"><span class="stat-num">5</span><span class="stat-label">Maturity Levels</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">25</span><span class="stat-label">Assessment Criteria</span></div>
+    <div class="stat-divider"></div>
+    <div class="stat"><span class="stat-num">AI</span><span class="stat-label">Personalized Report</span></div>
+  </div>
+</section>
+
+<!-- OVERVIEW -->
+<section id="overview">
+  <div class="section-label">WHY IT MATTERS</div>
+  <h2>The Case for Digital Supply Chains</h2>
+  <div class="grid4">
+    <div class="card">
+      <div class="card-icon">◈</div>
+      <h3>Operational Transparency</h3>
+      <p>Track every stage from supplier to final delivery with real-time visibility across your entire logistics network.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">⟳</div>
+      <h3>Intelligent Automation</h3>
+      <p>Warehouse robotics and AI-driven planning eliminate manual bottlenecks and dramatically improve throughput.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">◎</div>
+      <h3>Predictive Intelligence</h3>
+      <p>Machine learning forecasts demand patterns, optimizes inventory levels and prevents costly stockouts.</p>
+    </div>
+    <div class="card">
+      <div class="card-icon">◇</div>
+      <h3>Customer Experience</h3>
+      <p>Real-time tracking, faster deliveries, and proactive communication transform customer satisfaction scores.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGIES -->
+<section id="technologies">
+  <div class="section-label">TECH STACK</div>
+  <h2>Core Digital Technologies</h2>
+  <div class="tech-grid">
+    <div class="tech-card">
+      <div class="tech-num">01</div>
+      <h3>ERP Systems</h3>
+      <p>Centralized platforms integrating finance, logistics, procurement and inventory in one unified interface.</p>
+      <div class="tech-bar"><div class="tech-fill" style="width:88%"></div></div>
+      <span class="tech-pct">88% adoption in top-tier enterprises</span>
+    </div>
+    <div class="tech-card">
+      <div class="tech-num">02</div>
+      <h3>Internet of Things</h3>
+      <p>Sensor networks enabling real-time asset tracking, condition monitoring, and automated alerts.</p>
+      <div class="tech-bar"><div class="tech-fill" style="width:64%"></div></div>
+      <span class="tech-pct">64% adoption in top-tier enterprises</span>
+    </div>
+    <div class="tech-card">
+      <div class="tech-num">03</div>
+      <h3>Artificial Intelligence</h3>
+      <p>ML models optimizing delivery routes, warehouse layouts, and demand forecasting at scale.</p>
+      <div class="tech-bar"><div class="tech-fill" style="width:71%"></div></div>
+      <span class="tech-pct">71% adoption in top-tier enterprises</span>
+    </div>
+    <div class="tech-card">
+      <div class="tech-num">04</div>
+      <h3>Blockchain</h3>
+      <p>Immutable ledgers providing end-to-end traceability and trust between supply chain partners.</p>
+      <div class="tech-bar"><div class="tech-fill" style="width:29%"></div></div>
+      <span class="tech-pct">29% adoption in top-tier enterprises</span>
+    </div>
+    <div class="tech-card">
+      <div class="tech-num">05</div>
+      <h3>Cloud Platforms</h3>
+      <p>Scalable infrastructure enabling remote access, real-time collaboration and elastic capacity.</p>
+      <div class="tech-bar"><div class="tech-fill" style="width:92%"></div></div>
+      <span class="tech-pct">92% adoption in top-tier enterprises</span>
+    </div>
+    <div class="tech-card">
+      <div class="tech-num">06</div>
+      <h3>Advanced Analytics</h3>
+      <p>BI dashboards and data lakes transforming raw logistics data into actionable strategic insights.</p>
+      <div class="tech-bar"><div class="tech-fill" style="width:77%"></div></div>
+      <span class="tech-pct">77% adoption in top-tier enterprises</span>
+    </div>
+  </div>
+</section>
+
+<!-- ASSESSMENT -->
+<section id="assessment">
+  <div class="section-label">AI-POWERED</div>
+  <h2>Digital Maturity Assessment</h2>
+  <p class="section-sub">Answer 25 questions across 5 dimensions. Our AI generates a personalized strategic report.</p>
+
+  <div class="assessment-container">
+    <!-- DIMENSION TABS -->
+    <div class="dim-tabs" id="dimTabs">
+      <button class="dim-tab active" data-dim="0" onclick="switchDim(0)">
+        <span class="dim-icon">⬡</span> Infrastructure
+      </button>
+      <button class="dim-tab" data-dim="1" onclick="switchDim(1)">
+        <span class="dim-icon">◈</span> Operations
+      </button>
+      <button class="dim-tab" data-dim="2" onclick="switchDim(2)">
+        <span class="dim-icon">◎</span> Data & AI
+      </button>
+      <button class="dim-tab" data-dim="3" onclick="switchDim(3)">
+        <span class="dim-icon">◇</span> People
+      </button>
+      <button class="dim-tab" data-dim="4" onclick="switchDim(4)">
+        <span class="dim-icon">⟳</span> Customer
+      </button>
+    </div>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-wrap">
+      <div class="progress-bar"><div class="progress-fill" id="progressFill"></div></div>
+      <span class="progress-label" id="progressLabel">0 / 25 answered</span>
+    </div>
+
+    <!-- QUESTION PANELS -->
+    <div class="questions-panel" id="questionsPanel">
+      <!-- Injected by JS -->
+    </div>
+
+    <!-- API KEY INPUT -->
+    <div class="api-key-section">
+      <label class="api-label">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        Anthropic API Key <span class="api-note">(get yours free at console.anthropic.com)</span>
+      </label>
+      <input type="password" id="apiKey" placeholder="sk-ant-..." class="api-input">
+    </div>
+
+    <button class="btn-analyze" id="analyzeBtn" onclick="analyzeWithAI()">
+      <span id="analyzeBtnText">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+        Generate AI Report
+      </span>
+    </button>
+  </div>
+</section>
+
+<!-- KPI SIMULATOR -->
+<section id="simulator">
+  <div class="section-label">ROI CALCULATOR</div>
+  <h2>Supply Chain Impact Simulator</h2>
+  <p class="section-sub">Estimate the financial impact of full digital transformation on your operations.</p>
+
+  <div class="simulator-grid">
+    <div class="sim-inputs">
+      <div class="sim-field">
+        <label>Annual Logistics Cost ($)</label>
+        <input type="number" id="cost" placeholder="e.g. 5,000,000" oninput="updateSim()">
+      </div>
+      <div class="sim-field">
+        <label>Average Delivery Time (days)</label>
+        <input type="number" id="delivery" placeholder="e.g. 7" oninput="updateSim()">
+      </div>
+      <div class="sim-field">
+        <label>Annual Inventory Value ($)</label>
+        <input type="number" id="inventory" placeholder="e.g. 2,000,000" oninput="updateSim()">
+      </div>
+      <div class="sim-field">
+        <label>Number of Employees</label>
+        <input type="number" id="employees" placeholder="e.g. 200" oninput="updateSim()">
+      </div>
+    </div>
+    <div class="sim-results" id="simResults">
+      <div class="sim-placeholder">
+        <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.3"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        <p>Enter your figures to see projected impact</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ROADMAP -->
+<section id="roadmap">
+  <div class="section-label">TRANSFORMATION PATH</div>
+  <h2>Digital Transformation Roadmap</h2>
+  <div class="roadmap-timeline">
+    <div class="roadmap-line"></div>
+    <div class="roadmap-step">
+      <div class="step-node">1</div>
+      <div class="step-content">
+        <h3>Foundation</h3>
+        <p>Implement ERP infrastructure, centralize data, establish digital governance framework.</p>
+        <span class="step-timeline">Months 1–6</span>
+      </div>
+    </div>
+    <div class="roadmap-step">
+      <div class="step-node">2</div>
+      <div class="step-content">
+        <h3>Digitization</h3>
+        <p>Digitize warehouse management, automate inventory tracking, deploy barcode/RFID systems.</p>
+        <span class="step-timeline">Months 6–12</span>
+      </div>
+    </div>
+    <div class="roadmap-step">
+      <div class="step-node">3</div>
+      <div class="step-content">
+        <h3>Connectivity</h3>
+        <p>Deploy IoT sensors for real-time logistics monitoring, integrate supplier portals.</p>
+        <span class="step-timeline">Year 1–2</span>
+      </div>
+    </div>
+    <div class="roadmap-step">
+      <div class="step-node">4</div>
+      <div class="step-content">
+        <h3>Intelligence</h3>
+        <p>Introduce predictive analytics, AI forecasting, and machine learning optimization models.</p>
+        <span class="step-timeline">Year 2–3</span>
+      </div>
+    </div>
+    <div class="roadmap-step">
+      <div class="step-node">5</div>
+      <div class="step-content">
+        <h3>Autonomy</h3>
+        <p>Full automation, autonomous decision-making, self-optimizing supply chain networks.</p>
+        <span class="step-timeline">Year 3+</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <img src="logo.png" alt="KOVAC" class="footer-logo">
+      <span>KOVAC</span>
+    </div>
+    <p>Enterprise Digital Transformation Platform — AI-Powered Maturity Assessment</p>
+  </div>
+</footer>
+
+<!-- REPORT MODAL -->
+<div id="reportModal" class="modal">
+  <div class="modal-backdrop" onclick="closeModal()"></div>
+  <div class="modal-content">
+    <button class="modal-close" onclick="closeModal()">✕</button>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
