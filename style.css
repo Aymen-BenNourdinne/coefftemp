@@ -3208,6 +3208,7 @@ body.has-hero-sequence.hero-nav-visible > header {
   gap: 1.25rem;
   padding: 2rem;
   text-align: center;
+  pointer-events: none;
 }
 
 .hero-sequence__intro-kicker {
@@ -3358,6 +3359,7 @@ body.has-hero-sequence.hero-nav-visible > header {
   width: max-content;
   margin-top: 0 !important;
   gap: 1rem !important;
+  pointer-events: auto;
 }
 
 .hero-sequence__actions .cta-primary,

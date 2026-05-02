@@ -779,7 +779,9 @@ let cobeModulePromise = null;
 
 function loadCobeGlobe() {
   if (!cobeModulePromise) {
-    cobeModulePromise = import("./node_modules/cobe/dist/index.esm.js")
+    cobeModulePromise = import("https://esm.sh/cobe@2.0.1?bundle")
+      .then(module => module.default || module)
+      .catch(() => import("https://cdn.jsdelivr.net/npm/cobe@2.0.1/dist/index.esm.js"))
       .then(module => module.default || module);
   }
 
