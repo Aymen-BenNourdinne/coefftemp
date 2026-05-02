@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KOVAC | Digital Supply Chain Maturity Assessment</title>
+  <meta name="description" content="KOVAC helps supply chain, logistics, and operations teams assess digital maturity across infrastructure, operations, data and AI, people, and customer experience in 5-7 minutes.">
+  <meta name="keywords" content="digital supply chain maturity, digital readiness assessment, supply chain digital transformation, logistics visibility, ERP readiness, predictive analytics, operational efficiency, AI-assisted transformation roadmap">
+  <meta name="author" content="KOVAC">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#050b08">
+  <link rel="canonical" href="https://www.example.com/">
+
+  <meta property="og:title" content="KOVAC | Digital Supply Chain Maturity Assessment">
+  <meta property="og:description" content="Benchmark supply chain digital readiness, identify operational gaps, preview KPI impact, and generate an AI-assisted transformation roadmap.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.example.com/">
+  <meta property="og:image" content="https://www.example.com/og-kovac-placeholder.png">
+  <meta property="og:image:alt" content="KOVAC digital supply chain maturity assessment interface">
+  <meta property="og:site_name" content="KOVAC">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KOVAC | Digital Supply Chain Maturity Assessment">
+  <meta name="twitter:description" content="Assess ERP readiness, logistics visibility, predictive analytics adoption, and transformation priorities in minutes.">
+  <meta name="twitter:image" content="https://www.example.com/og-kovac-placeholder.png">
+  <meta name="twitter:image:alt" content="KOVAC digital supply chain maturity assessment interface">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="output.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23050b08'/%3E%3Cpath d='M18 14v36h8V37l15 13h12L34 31 52 14H40L26 26V14Z' fill='%2300ff9c'/%3E%3C/svg%3E" type="image/svg+xml">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "KOVAC",
+    "url": "https://www.example.com/",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Any",
+    "description": "KOVAC is a digital supply chain maturity assessment platform for benchmarking ERP readiness, logistics visibility, predictive analytics adoption, operational efficiency, and transformation priorities.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "featureList": [
+      "25 weighted yes or no assessment questions",
+      "Five digital supply chain maturity dimensions",
+      "Weighted maturity score",
+      "KPI impact simulator",
+      "AI-assisted transformation roadmap in prototype mode"
+    ]
+  }
+  </script>
+</head>
+
+<body id="top" class="min-h-screen overflow-x-hidden bg-[var(--bg)] text-[var(--text)] antialiased selection:bg-[rgba(0,255,156,0.22)] selection:text-white">
+  <a href="#assessment" class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[9999] focus:rounded-full focus:bg-[var(--green)] focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-black">Skip to assessment</a>
+
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <div class="orb orb-a" data-orb aria-hidden="true"></div>
+  <div class="orb orb-b" data-orb aria-hidden="true"></div>
+  <div class="orb orb-c" data-orb aria-hidden="true"></div>
+
+  <header class="fixed inset-x-0 top-0 z-50 border-b border-[color:var(--border)] bg-[rgba(5,11,8,0.84)] backdrop-blur-xl">
+    <div class="mx-auto flex max-w-[1280px] items-center gap-4 px-4 py-4 sm:px-6 lg:px-8">
+      <a href="#top" class="flex min-w-0 items-center gap-3" aria-label="KOVAC home">
+        <span class="logo-shell relative flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[rgba(0,255,156,0.22)] bg-[rgba(7,20,14,0.9)] shadow-[0_0_24px_rgba(0,255,156,0.14)]">
+          <svg id="headerLogo" class="header-logo h-6 w-6" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M18 14V50H26V37L41 50H53L34 31L52 14H40L26 26V14H18Z" fill="url(#kovacLogoGradient)"></path>
+            <defs>
+              <linearGradient id="kovacLogoGradient" x1="18" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00ff9c"></stop>
+                <stop offset="1" stop-color="#00d4ff"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+          <div id="pulseRings" class="pulse-rings" aria-hidden="true">
+            <div class="ring ring1"></div>
+            <div class="ring ring2"></div>
+            <div class="ring ring3"></div>
+          </div>
+        </span>
+        <span class="min-w-0">
+          <span class="brand-wordmark block text-base font-semibold uppercase tracking-[0.34em] text-[var(--green)] sm:text-lg">KOVAC</span>
+          <span class="hidden text-xs text-[var(--text-muted)] sm:block">Supply chain maturity diagnostic</span>
+        </span>
+      </a>
+
+      <nav class="ml-auto hidden items-center gap-7 text-sm text-[var(--text-dim)] md:flex" aria-label="Primary navigation">
+        <a class="nav-link" href="#overview">What you get</a>
+        <a class="nav-link" href="#technologies">Model</a>
+        <a class="nav-link" href="#assessment">Assessment</a>
+        <a class="nav-link" href="#simulator">Impact</a>
+        <a class="nav-link" href="#roadmap">Roadmap</a>
+      </nav>
+
+      <div class="hidden items-center gap-3 md:flex">
+        <button type="button" class="inline-flex items-center justify-center rounded-full border border-[color:var(--border)] px-4 py-2 text-sm font-medium text-[var(--text-dim)] transition duration-200 hover:border-[color:var(--border-bright)] hover:text-[var(--text)]" onclick="document.getElementById('technologies').scrollIntoView({ behavior: 'smooth' })">
+          Review model
+        </button>
+        <button type="button" class="btn-lift inline-flex items-center justify-center rounded-full bg-[linear-gradient(135deg,var(--green),var(--cyan))] px-5 py-2.5 text-sm font-semibold text-black shadow-[0_0_24px_rgba(0,255,156,0.2)]" onclick="scrollAssessment()">
+          Start assessment
+        </button>
+      </div>
+
+      <button id="navToggle" type="button" class="ml-auto inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-[color:var(--border)] bg-[rgba(7,20,14,0.88)] text-[var(--text)] transition duration-200 hover:border-[color:var(--border-bright)] md:hidden" aria-label="Toggle navigation" aria-controls="mobileNav" aria-expanded="false">
+        <svg class="h-5 w-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 7H20"></path>
+          <path d="M4 12H20"></path>
+          <path d="M4 17H20"></path>
+        </svg>
+      </button>
+    </div>
+
+    <nav id="mobileNav" class="mobile-nav border-t border-[color:var(--border)] px-4 pb-4 md:hidden" aria-label="Mobile navigation" hidden>
+      <div class="mx-auto grid max-w-[1280px] gap-2 rounded-3xl border border-[color:var(--border)] bg-[rgba(7,20,14,0.94)] p-3 shadow-[0_24px_60px_rgba(0,0,0,0.38)]">
+        <a class="mobile-nav-link" href="#overview">What you get</a>
+        <a class="mobile-nav-link" href="#technologies">Model</a>
+        <a class="mobile-nav-link" href="#assessment">Assessment</a>
+        <a class="mobile-nav-link" href="#simulator">Impact preview</a>
+        <a class="mobile-nav-link" href="#roadmap">Roadmap</a>
+        <button type="button" class="mt-2 rounded-2xl bg-[linear-gradient(135deg,var(--green),var(--cyan))] px-4 py-3 text-sm font-semibold text-black" onclick="scrollAssessment()">Start assessment</button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="relative mx-auto grid max-w-[1280px] gap-12 px-4 pb-16 pt-32 sm:px-6 sm:pb-20 sm:pt-36 lg:grid-cols-[minmax(0,1fr)_500px] lg:items-center lg:px-8 lg:pb-24 lg:pt-40 xl:grid-cols-[minmax(0,1fr)_560px]" aria-labelledby="hero-title">
+      <div class="space-y-8" data-hero-copy>
+        <div class="inline-flex max-w-full items-center gap-3 rounded-full border border-[color:var(--border-bright)] bg-[rgba(0,255,156,0.08)] px-4 py-2 text-[11px] font-semibold uppercase tracking-[0.24em] text-[var(--green)]">
+          <span class="h-2 w-2 rounded-full bg-[var(--green)] shadow-[0_0_12px_rgba(0,255,156,0.8)]"></span>
+          Digital readiness assessment for supply chain leaders
+        </div>
+
+        <div class="max-w-[780px]">
+          <h1 id="hero-title" class="font-display text-4xl font-semibold leading-[1.02] text-white sm:text-5xl lg:text-7xl">
+            Benchmark your digital supply chain maturity before the next transformation bet.
+          </h1>
+          <p class="mt-6 max-w-[680px] text-base leading-8 text-[var(--text-dim)] sm:text-lg">
+            KOVAC gives operations, logistics, and transformation teams a structured current-state diagnostic across ERP readiness, logistics visibility, predictive analytics, workforce capability, and customer-facing transparency.
+          </p>
+        </div>
+
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center">
+          <button type="button" class="btn-lift inline-flex items-center justify-center gap-3 rounded-full bg-[linear-gradient(135deg,var(--green),var(--cyan))] px-6 py-4 text-sm font-semibold text-black shadow-[0_0_34px_rgba(0,255,156,0.24)]" onclick="scrollAssessment()" data-micro-button>
+            Start the 5-7 minute assessment
+            <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+              <path d="M5 12H19"></path>
+              <path d="M13 6L19 12L13 18"></path>
+            </svg>
+          </button>
+          <a href="#overview" class="inline-flex items-center justify-center rounded-full border border-[color:var(--border)] px-6 py-4 text-sm font-semibold text-[var(--text-dim)] transition duration-200 hover:border-[color:var(--border-bright)] hover:text-white">
+            See what you get
+          </a>
+        </div>
+
+        <div class="grid gap-3 sm:grid-cols-2 xl:grid-cols-4">
+          <article class="hero-stat surface-panel p-5" data-hero-stat>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Time to complete</p>
+            <p class="mt-3 font-display text-3xl font-semibold text-white">5-7 min</p>
+          </article>
+          <article class="hero-stat surface-panel p-5 " data-hero-stat>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Assessment scope</p>
+            <p class="mt-3 font-display text-3xl font-semibold text-white">5 dimensions</p>
+          </article>
+          <article class="hero-stat surface-panel p-5" data-hero-stat>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Scoring model</p>
+            <p class="mt-3 font-display text-3xl font-semibold text-white">Weighted</p>
+          </article>
+          <article class="hero-stat surface-panel p-5" data-hero-stat>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Output</p>
+            <p class="mt-3 font-display text-3xl font-semibold text-white">Roadmap</p>
+          </article>
+        </div>
+      </div>
+
+      <article class="hero-console surface-panel relative overflow-hidden p-6 sm:p-7" data-hero-panel aria-label="KOVAC assessment preview">
+        <div class="absolute right-6 top-6 flex gap-2" aria-hidden="true">
+          <span class="h-2.5 w-2.5 rounded-full bg-[rgba(0,255,156,0.28)]"></span>
+          <span class="h-2.5 w-2.5 rounded-full bg-[rgba(0,212,255,0.32)]"></span>
+          <span class="h-2.5 w-2.5 rounded-full bg-[rgba(214,255,232,0.18)]"></span>
+        </div>
+
+        <div class="space-y-7">
+          <div>
+            <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--green)]">KOVAC diagnostic console</p>
+            <h2 class="mt-4 font-display text-2xl font-semibold text-white sm:text-3xl">From vague transformation ambition to measurable operating capability.</h2>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-[150px_minmax(0,1fr)]">
+            <div class="score-orbit mx-auto flex h-[150px] w-[150px] items-center justify-center rounded-full" aria-label="Example maturity score 68 percent">
+              <div class="flex h-[112px] w-[112px] flex-col items-center justify-center rounded-full border border-[rgba(0,255,156,0.16)] bg-[rgba(5,11,8,0.9)]">
+                <span class="font-display text-5xl font-semibold text-[var(--green)]">68</span>
+                <span class="font-mono text-[10px] uppercase tracking-[0.24em] text-[var(--text-muted)]">maturity</span>
+              </div>
+            </div>
+
+            <div class="grid gap-3">
+              <div class="rounded-2xl border border-[rgba(0,255,156,0.12)] bg-[rgba(5,11,8,0.64)] p-4">
+                <div class="flex items-center justify-between gap-4">
+                  <p class="text-sm font-semibold text-white">Operations</p>
+                  <p class="font-mono text-xs text-[var(--green)]">Strong</p>
+                </div>
+                <div class="mt-3 h-2 overflow-hidden rounded-full bg-[rgba(0,255,156,0.08)]">
+                  <div class="h-full w-[76%] rounded-full bg-[linear-gradient(90deg,var(--green),var(--cyan))]"></div>
+                </div>
+              </div>
+
+              <div class="rounded-2xl border border-[rgba(0,255,156,0.12)] bg-[rgba(5,11,8,0.64)] p-4">
+                <div class="flex items-center justify-between gap-4">
+                  <p class="text-sm font-semibold text-white">Data and AI</p>
+                  <p class="font-mono text-xs text-[#f5a623]">Gap</p>
+                </div>
+                <div class="mt-3 h-2 overflow-hidden rounded-full bg-[rgba(0,255,156,0.08)]">
+                  <div class="h-full w-[42%] rounded-full bg-[linear-gradient(90deg,#f5a623,var(--cyan))]"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="grid gap-3">
+            <div class="console-row">
+              <span class="console-index">01</span>
+              <p>Weighted maturity score and dimension-level gap profile</p>
+            </div>
+            <div class="console-row">
+              <span class="console-index">02</span>
+              <p>Business value preview for cost, lead time, inventory, and productivity</p>
+            </div>
+            <div class="console-row">
+              <span class="console-index">03</span>
+              <p>Prototype AI-assisted report for roadmap discussion and stakeholder alignment</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <div class="lg:col-span-2" data-hero-proof>
+        <div class="flex flex-wrap items-center gap-3 rounded-[2rem] border border-[color:var(--border)] bg-[rgba(7,20,14,0.58)] p-3 text-xs text-[var(--text-dim)] backdrop-blur-xl">
+          <span class="metric-pill">ERP readiness</span>
+          <span class="metric-pill">Logistics visibility</span>
+          <span class="metric-pill">Predictive analytics</span>
+          <span class="metric-pill">Digital governance</span>
+          <span class="metric-pill">Customer transparency</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24" aria-labelledby="overview-title">
+      <div class="grid gap-10 lg:grid-cols-[minmax(0,0.95fr)_minmax(0,1.05fr)] lg:items-end">
+        <div>
+          <p class="section-kicker">What you get</p>
+          <h2 id="overview-title" class="mt-4 font-display text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">
+            A digital readiness assessment that feels like a decision tool, not a questionnaire.
+          </h2>
+        </div>
+        <p class="text-base leading-8 text-[var(--text-dim)]">
+          KOVAC is built for teams that need a credible way to align supply chain digital transformation priorities before committing budget to platforms, automation, analytics, or AI-assisted operating changes.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-5 lg:grid-cols-3">
+        <article class="surface-panel p-6" data-reveal>
+          <div class="feature-icon">01</div>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Weighted maturity score</h3>
+          <p class="mt-4 text-sm leading-7 text-[var(--text-dim)]">
+            See how your current capabilities score when foundational systems, data quality, governance, and customer-facing visibility are weighted by business importance.
+          </p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <div class="feature-icon">02</div>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Dimension-by-dimension gaps</h3>
+          <p class="mt-4 text-sm leading-7 text-[var(--text-dim)]">
+            Separate infrastructure constraints from operational execution, predictive analytics readiness, people capability, and service transparency issues.
+          </p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <div class="feature-icon">03</div>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Roadmap framing</h3>
+          <p class="mt-4 text-sm leading-7 text-[var(--text-dim)]">
+            Turn assessment answers into a practical transformation narrative that highlights priority actions, risk areas, and the next operating-model upgrades.
+          </p>
+        </article>
+      </div>
+
+      <div class="mt-6 grid gap-5 lg:grid-cols-[0.85fr_1.15fr]">
+        <aside class="surface-panel p-6" data-reveal>
+          <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--cyan)]">Trust signal</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Built around operational evidence.</h3>
+          <p class="mt-4 text-sm leading-7 text-[var(--text-dim)]">
+            The assessment avoids generic AI hype. It focuses on whether the organization can reliably execute digital workflows, monitor performance, connect partners, and use data for better supply chain decisions.
+          </p>
+        </aside>
+
+        <div class="grid gap-5 sm:grid-cols-3">
+          <article class="surface-panel p-6" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Audience</p>
+            <p class="mt-4 text-lg font-semibold text-white">COOs, supply chain directors, logistics leaders, transformation teams</p>
+          </article>
+          <article class="surface-panel p-6" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Use case</p>
+            <p class="mt-4 text-lg font-semibold text-white">Pre-project diagnostic, workshop starter, or executive alignment tool</p>
+          </article>
+          <article class="surface-panel p-6" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Outcome</p>
+            <p class="mt-4 text-lg font-semibold text-white">A clearer view of readiness, risk, and next transformation priorities</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="technologies" class="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24" aria-labelledby="method-title">
+      <div class="max-w-[850px]">
+        <p class="section-kicker">Assessment model</p>
+        <h2 id="method-title" class="mt-4 font-display text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">
+          Five dimensions that map to real supply chain digital transformation work.
+        </h2>
+        <p class="mt-5 text-base leading-8 text-[var(--text-dim)]">
+          KOVAC evaluates the capabilities that determine whether digital investments can produce durable operational efficiency, better logistics visibility, and more reliable customer outcomes.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+        <article class="surface-panel p-6" data-reveal>
+          <p class="dimension-number">01</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Infrastructure</h3>
+          <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">ERP readiness, cloud access, API integration, cybersecurity controls, and remote access foundations.</p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <p class="dimension-number">02</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Operations</h3>
+          <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">Warehouse digitization, order automation, supplier management, asset tracking, and real-time logistics visibility.</p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <p class="dimension-number">03</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Data and AI</h3>
+          <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">KPI monitoring, predictive analytics, demand forecasting, route optimization, and data-driven planning discipline.</p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <p class="dimension-number">04</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">People</h3>
+          <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">Transformation ownership, digital skills, leadership alignment, governance, and adoption capability.</p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <p class="dimension-number">05</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Customer experience</h3>
+          <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">Order transparency, digital service options, customer communication, and satisfaction measurement.</p>
+        </article>
+
+        <article class="surface-panel p-6" data-reveal>
+          <p class="dimension-number">Weighted</p>
+          <h3 class="mt-4 font-display text-2xl font-semibold text-white">Capability importance matters</h3>
+          <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">Not every yes/no answer has equal impact. Critical enablers such as ERP coverage, digital inventory, and forecasting carry more weight.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="assessment" class="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24" aria-labelledby="assessment-title">
+      <div class="grid gap-6 lg:grid-cols-[340px_minmax(0,1fr)] xl:grid-cols-[380px_minmax(0,1fr)]">
+        <aside class="space-y-5">
+          <div class="surface-panel p-6" data-reveal>
+            <p class="section-kicker">Live assessment</p>
+            <h2 id="assessment-title" class="mt-3 font-display text-3xl font-semibold text-white">Answer based on current operations, not future intent.</h2>
+            <p class="mt-4 text-sm leading-7 text-[var(--text-dim)]">
+              A useful diagnostic starts with the actual operating model. Use the assessment to surface where the supply chain is ready for digital acceleration and where the basics still need attention.
+            </p>
+          </div>
+
+          <div class="surface-panel p-6" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--cyan)]">Best used for</p>
+            <div class="mt-5 space-y-4">
+              <div class="rounded-2xl border border-[rgba(0,255,156,0.1)] bg-[rgba(7,20,14,0.78)] p-4 text-sm leading-7 text-[var(--text-dim)]">
+                Supply chain teams aligning ERP, inventory, transportation, and visibility priorities.
+              </div>
+              <div class="rounded-2xl border border-[rgba(0,255,156,0.1)] bg-[rgba(7,20,14,0.78)] p-4 text-sm leading-7 text-[var(--text-dim)]">
+                Transformation leaders validating readiness before automation or analytics investments.
+              </div>
+              <div class="rounded-2xl border border-[rgba(0,255,156,0.1)] bg-[rgba(7,20,14,0.78)] p-4 text-sm leading-7 text-[var(--text-dim)]">
+                Advisory teams that need a sharper digital maturity conversation with stakeholders.
+              </div>
+            </div>
+          </div>
+
+          <div class="surface-panel p-6" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--green)]">After completion</p>
+            <div class="mt-5 space-y-4">
+              <div class="check-row">Review the weighted maturity score and dimension profile.</div>
+              <div class="check-row">Estimate business value through the KPI simulator.</div>
+              <div class="check-row">Optionally generate a prototype report for roadmap framing.</div>
+            </div>
+          </div>
+        </aside>
+
+        <div class="assessment-container surface-panel overflow-hidden p-0" data-reveal>
+          <div class="border-b border-[color:var(--border)] px-6 py-6 sm:px-8">
+            <div class="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
+              <div class="max-w-[640px]">
+                <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--green)]">Assessment workspace</p>
+                <h3 class="mt-3 font-display text-2xl font-semibold text-white sm:text-3xl">Digital readiness across the supply chain operating model</h3>
+                <p class="mt-3 text-sm leading-7 text-[var(--text-dim)]">
+                  Switch between dimensions, answer each weighted prompt, and let the score reflect current capability strength instead of aspirational plans.
+                </p>
+              </div>
+
+              <div class="grid gap-3 sm:grid-cols-2">
+                <div class="rounded-2xl border border-[rgba(0,255,156,0.12)] bg-[rgba(7,20,14,0.78)] px-4 py-3">
+                  <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Question set</p>
+                  <p class="mt-2 font-display text-xl font-semibold text-white">25 weighted checks</p>
+                </div>
+                <div class="rounded-2xl border border-[rgba(0,255,156,0.12)] bg-[rgba(7,20,14,0.78)] px-4 py-3">
+                  <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Method</p>
+                  <p class="mt-2 font-display text-xl font-semibold text-white">Yes/no evidence</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="dim-tabs" id="dimTabs" role="tablist" aria-label="Assessment dimensions">
+            <button type="button" class="dim-tab active" data-dim="0" onclick="switchDim(0)" role="tab" aria-selected="true">
+              <span class="dim-tab-label">Infrastructure</span>
+              <span class="dim-tab-sub">ERP and integration</span>
+            </button>
+            <button type="button" class="dim-tab" data-dim="1" onclick="switchDim(1)" role="tab" aria-selected="false">
+              <span class="dim-tab-label">Operations</span>
+              <span class="dim-tab-sub">Visibility and automation</span>
+            </button>
+            <button type="button" class="dim-tab" data-dim="2" onclick="switchDim(2)" role="tab" aria-selected="false">
+              <span class="dim-tab-label">Data and AI</span>
+              <span class="dim-tab-sub">KPIs and forecasting</span>
+            </button>
+            <button type="button" class="dim-tab" data-dim="3" onclick="switchDim(3)" role="tab" aria-selected="false">
+              <span class="dim-tab-label">People</span>
+              <span class="dim-tab-sub">Governance and skills</span>
+            </button>
+            <button type="button" class="dim-tab" data-dim="4" onclick="switchDim(4)" role="tab" aria-selected="false">
+              <span class="dim-tab-label">Customer experience</span>
+              <span class="dim-tab-sub">Service and transparency</span>
+            </button>
+          </div>
+
+          <div class="progress-wrap">
+            <div class="progress-stack">
+              <p class="font-mono text-[11px] uppercase tracking-[0.24em] text-[var(--text-muted)]">Completion</p>
+              <div class="progress-bar" aria-hidden="true">
+                <div class="progress-fill" id="progressFill"></div>
+              </div>
+            </div>
+            <span class="progress-label" id="progressLabel">0 / 25 answered</span>
+          </div>
+
+          <div class="questions-panel" id="questionsPanel" aria-live="polite">
+            <!-- Questions injected by script.js -->
+          </div>
+
+          <details class="prototype-drawer border-t border-[color:var(--border)]">
+            <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 sm:px-8">
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--cyan)]">Prototype report generation</p>
+                <p class="mt-2 text-sm leading-7 text-[var(--text-dim)]">Optional browser-based report generation for demo use only. Public production should move this flow to a secure backend or serverless function.</p>
+              </div>
+              <span class="prototype-toggle-icon inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-2xl border border-[color:var(--border)] bg-[rgba(7,20,14,0.84)] text-[var(--text)]" aria-hidden="true">
+                <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M12 5V19"></path>
+                  <path d="M5 12H19"></path>
+                </svg>
+              </span>
+            </summary>
+
+            <div class="api-key-section px-6 pb-6 pt-0 sm:px-8 sm:pb-8">
+              <label class="api-label" for="apiKey">
+                Anthropic API key
+                <span class="api-note">Prototype mode only</span>
+              </label>
+              <input type="password" id="apiKey" placeholder="Enter a prototype key for report generation" class="api-input" autocomplete="off">
+              <p class="api-disclaimer">
+                Security note: browser-side keys are appropriate for prototypes and internal demos only. Production report generation should be handled server-side with controlled credentials, rate limiting, and auditability.
+              </p>
+
+              <button type="button" class="btn-analyze mt-5" id="analyzeBtn" onclick="analyzeWithAI()" data-micro-button>
+                <span id="analyzeBtnText">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M12 1V4"></path>
+                    <path d="M12 20V23"></path>
+                    <path d="M4.22 4.22L6.34 6.34"></path>
+                    <path d="M17.66 17.66L19.78 19.78"></path>
+                    <path d="M1 12H4"></path>
+                    <path d="M20 12H23"></path>
+                    <path d="M4.22 19.78L6.34 17.66"></path>
+                    <path d="M17.66 6.34L19.78 4.22"></path>
+                  </svg>
+                  Generate prototype report
+                </span>
+              </button>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="simulator" class="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24" aria-labelledby="simulator-title">
+      <div class="grid gap-6 lg:grid-cols-[330px_minmax(0,1fr)] xl:grid-cols-[380px_minmax(0,1fr)]">
+        <div class="space-y-5">
+          <div class="surface-panel p-6" data-reveal>
+            <p class="section-kicker">Business impact preview</p>
+            <h2 id="simulator-title" class="mt-3 font-display text-3xl font-semibold text-white">Translate maturity into operational impact assumptions.</h2>
+            <p class="mt-4 text-sm leading-7 text-[var(--text-dim)]">
+              This simulator is a directional planning tool for estimating how stronger digital operations, better data visibility, and disciplined execution could affect cost, service, inventory, and productivity.
+            </p>
+          </div>
+
+          <div class="surface-panel p-6" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--cyan)]">Benchmark assumptions</p>
+            <div class="mt-5 space-y-4">
+              <div class="assumption-card">
+                <p class="font-display text-xl font-semibold text-white">Logistics efficiency</p>
+                <p class="mt-2 text-sm leading-7 text-[var(--text-dim)]">Better planning, visibility, and automation reduce waste, expedites, and execution friction.</p>
+              </div>
+              <div class="assumption-card">
+                <p class="font-display text-xl font-semibold text-white">Working capital</p>
+                <p class="mt-2 text-sm leading-7 text-[var(--text-dim)]">Improved forecasting and inventory discipline can tighten stock levels without sacrificing service stability.</p>
+              </div>
+              <div class="assumption-card">
+                <p class="font-display text-xl font-semibold text-white">Productivity</p>
+                <p class="mt-2 text-sm leading-7 text-[var(--text-dim)]">Digital workflows reduce manual coordination and increase decision speed for planning and frontline teams.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-6 xl:grid-cols-[minmax(0,0.88fr)_minmax(0,1.12fr)]">
+          <div class="surface-panel p-6 sm:p-7" data-reveal>
+            <p class="font-mono text-[11px] uppercase tracking-[0.28em] text-[var(--green)]">KPI input panel</p>
+            <div class="mt-6 grid gap-5">
+              <label class="sim-field">
+                <span>Annual logistics cost (USD)</span>
+                <input type="number" id="cost" placeholder="Example: 5000000" oninput="updateSim()">
+              </label>
+
+              <label class="sim-field">
+                <span>Average delivery time (days)</span>
+                <input type="number" id="delivery" placeholder="Example: 7" oninput="updateSim()">
+              </label>
+
+              <label class="sim-field">
+                <span>Annual inventory value (USD)</span>
+                <input type="number" id="inventory" placeholder="Example: 2000000" oninput="updateSim()">
+              </label>
+
+              <label class="sim-field">
+                <span>Employees involved</span>
+                <input type="number" id="employees" placeholder="Example: 200" oninput="updateSim()">
+              </label>
+            </div>
+          </div>
+
+          <div class="sim-results surface-panel p-6 sm:p-7" id="simResults" aria-live="polite" data-reveal>
+            <div class="sim-placeholder">
+              <svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M3 17L9 11L13 15L21 7"></path>
+                <path d="M14 7H21V14"></path>
+              </svg>
+              <p>Enter your current figures to preview potential digital transformation impact on cost, lead time, inventory, and workforce productivity.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="roadmap" class="mx-auto max-w-[1280px] px-4 py-16 sm:px-6 lg:px-8 lg:py-24" aria-labelledby="roadmap-title">
+      <div class="flex max-w-[850px] flex-col gap-5">
+        <p class="section-kicker">Transformation roadmap</p>
+        <h2 id="roadmap-title" class="font-display text-3xl font-semibold text-white sm:text-4xl lg:text-5xl">A realistic path from fragmented operations to intelligent execution.</h2>
+        <p class="text-base leading-8 text-[var(--text-dim)]">
+          Strong digital supply chains are built in stages. KOVAC frames maturity as a sequence of operational upgrades so teams can improve the backbone first, then scale visibility, analytics, and optimization with less risk.
+        </p>
+      </div>
+
+      <div class="roadmap-timeline mt-12">
+        <div class="roadmap-line" aria-hidden="true"></div>
+
+        <article class="roadmap-step" data-reveal>
+          <div class="step-node">1</div>
+          <div class="step-content surface-panel">
+            <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-[var(--green)]">Phase 1</p>
+            <h3>Stabilize the digital backbone</h3>
+            <p>Strengthen ERP coverage, data ownership, cybersecurity, access control, and integration discipline before adding advanced workflow layers.</p>
+            <span class="step-timeline">Months 1-6</span>
+          </div>
+        </article>
+
+        <article class="roadmap-step" data-reveal>
+          <div class="step-node">2</div>
+          <div class="step-content surface-panel">
+            <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-[var(--green)]">Phase 2</p>
+            <h3>Digitize priority workflows</h3>
+            <p>Remove paper, spreadsheets, and disconnected approvals from inventory, purchasing, supplier coordination, and exception handling.</p>
+            <span class="step-timeline">Months 6-12</span>
+          </div>
+        </article>
+
+        <article class="roadmap-step" data-reveal>
+          <div class="step-node">3</div>
+          <div class="step-content surface-panel">
+            <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-[var(--green)]">Phase 3</p>
+            <h3>Increase end-to-end visibility</h3>
+            <p>Connect suppliers, logistics partners, warehouse operations, and customer-facing systems so delays and service risk are easier to manage.</p>
+            <span class="step-timeline">Year 1-2</span>
+          </div>
+        </article>
+
+        <article class="roadmap-step" data-reveal>
+          <div class="step-node">4</div>
+          <div class="step-content surface-panel">
+            <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-[var(--green)]">Phase 4</p>
+            <h3>Operationalize predictive analytics</h3>
+            <p>Expand KPI monitoring, forecasting, and optimization so data becomes a working control layer for cost, lead time, and inventory decisions.</p>
+            <span class="step-timeline">Year 2-3</span>
+          </div>
+        </article>
+
+        <article class="roadmap-step" data-reveal>
+          <div class="step-node">5</div>
+          <div class="step-content surface-panel">
+            <p class="font-mono text-[11px] uppercase tracking-[0.26em] text-[var(--green)]">Phase 5</p>
+            <h3>Move toward intelligent optimization</h3>
+            <p>Layer AI-assisted decision support, automation, and continuous improvement on top of a stable operating model so gains are durable.</p>
+            <span class="step-timeline">Year 3+</span>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-[color:var(--border)] py-10">
+    <div class="mx-auto flex max-w-[1280px] flex-col gap-5 px-4 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:px-8">
+      <div class="flex items-center gap-3">
+        <span class="logo-shell flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-[rgba(0,255,156,0.18)] bg-[rgba(7,20,14,0.86)]">
+          <svg class="h-5 w-5" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+            <path d="M18 14V50H26V37L41 50H53L34 31L52 14H40L26 26V14H18Z" fill="url(#footerLogoGradient)"></path>
+            <defs>
+              <linearGradient id="footerLogoGradient" x1="18" y1="14" x2="52" y2="50" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#00ff9c"></stop>
+                <stop offset="1" stop-color="#00d4ff"></stop>
+              </linearGradient>
+            </defs>
+          </svg>
+        </span>
+        <div>
+          <p class="brand-wordmark text-base font-semibold uppercase tracking-[0.32em] text-[var(--green)]">KOVAC</p>
+          <p class="text-sm text-[var(--text-muted)]">Digital supply chain maturity assessment platform</p>
+        </div>
+      </div>
+
+      <p class="max-w-[720px] text-sm leading-7 text-[var(--text-dim)]">
+        KOVAC helps teams benchmark digital supply chain maturity, align operational transformation priorities, and frame AI-assisted roadmap discussions with more structure and credibility.
+      </p>
+    </div>
+  </footer>
+
+  <div id="reportModal" class="modal" role="dialog" aria-modal="true" aria-label="Digital maturity report">
+    <div class="modal-backdrop" onclick="closeModal()"></div>
+
+    <div class="modal-content">
+      <button type="button" class="modal-close" onclick="closeModal()" aria-label="Close report modal">
+        <svg class="h-4 w-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M6 6L18 18"></path>
+          <path d="M18 6L6 18"></path>
+        </svg>
+      </button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="vendor/anime.umd.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,38 @@
+{
+  "standalone": {
+    "hashes": [
+      {
+        "file": "screenshots/standalone-globe-1.png",
+        "hash": "10a854cd670dc0b5361345c12f954168269bdfde1e7c2512a4a0f0850e64cb31"
+      },
+      {
+        "file": "screenshots/standalone-globe-2.png",
+        "hash": "04fae78486861affcfd04cafdb613535cdd90429c4854e83d05a6d60efa7a71c"
+      },
+      {
+        "file": "screenshots/standalone-globe-3.png",
+        "hash": "836c59dc87a9ec9f69f93bfd8eb17d632e0922c5625a63652d52a57a4979acc9"
+      }
+    ],
+    "same12": false,
+    "same23": false
+  },
+  "iframe": {
+    "hashes": [
+      {
+        "file": "screenshots/iframe-globe-1.png",
+        "hash": "9577db3b42aa33d49f671656836ffd56aa0089640897b7491b4ccbf14ac55441"
+      },
+      {
+        "file": "screenshots/iframe-globe-2.png",
+        "hash": "efe44a367cbc82f872c3b4f63c2db0947a676b05d6719fe3cb7fa4e51d472fe1"
+      },
+      {
+        "file": "screenshots/iframe-globe-3.png",
+        "hash": "8d90c7008b4c3aa614fec5faf08a752cb8bd7870ea69d064e78c608083fea6dd"
+      }
+    ],
+    "same12": false,
+    "same23": false
+  }
+}
