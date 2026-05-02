@@ -2783,15 +2783,39 @@ function showError(msg, developerNote = "") {
   `);
 }
 
+window.submitApiKeyAndAnalyze = function() {
+  const input = document.getElementById("geminiApiKeyInput");
+  if (input && input.value.trim()) {
+    window.KOVAC_DEMO_CONFIG = window.KOVAC_DEMO_CONFIG || {};
+    window.KOVAC_DEMO_CONFIG.reportApiKey = input.value.trim();
+    // Close overlay briefly or just immediately run analyze
+    analyzeWithAI();
+  } else {
+    input.style.borderColor = "red";
+  }
+};
+
 async function analyzeWithAI() {
   const config = getDemoReportConfig();
   const { scores, weightedScore, maxAnsweredWeight, totalAnswered, pct } = getScores();
 
   if (!config.reportApiKey || config.reportApiKey === "PASTE_KEY_HERE") {
-    showError(
-      "The demo report service is not configured.",
-      "Set window.KOVAC_DEMO_CONFIG.reportApiKey in index.html before running this page."
-    );
+    openReportOverlay(`
+      <div class="report-state">
+        <span class="report-state__eyebrow" style="color: var(--cyan);">API Required</span>
+        <h3 style="margin-bottom: 0.5rem;">Gemini API Key Needed</h3>
+        <p style="margin-bottom: 1.5rem; text-wrap: balance;">To generate the final readiness report, please provide a Gemini API key. This key runs locally in your browser and is not uploaded anywhere.</p>
+        <div style="width: 100%; max-width: 400px; margin: 0 auto; text-align: left;">
+          <input type="password" id="geminiApiKeyInput" placeholder="AIzaSy..." style="width: 100%; padding: 0.85rem; border-radius: 0.5rem; border: 1px solid var(--border-bright); background: rgba(0,0,0,0.4); color: white; margin-bottom: 1rem; font-family: var(--font-mono); outline: none; transition: border-color 0.2s;" onfocus="this.style.borderColor='var(--green)'" onblur="this.style.borderColor='var(--border-bright)'" />
+          <button type="button" class="cta-primary" onclick="submitApiKeyAndAnalyze()" style="width: 100%; min-height: 3.5rem; border-radius: 0.5rem; background: linear-gradient(135deg, #7dff9f 0%, #5effc7 58%, #6ef0ff 100%); color: black; font-weight: 700; cursor: pointer; border: none;">
+            Save & Generate Report
+          </button>
+        </div>
+        <p style="margin-top: 1.5rem; font-size: 0.85rem; color: var(--text-dim);">
+          Need an API key? <a href="https://aistudio.google.com/app/apikey" target="_blank" style="color: var(--green); text-decoration: underline;">Get yours from Google AI Studio</a>.
+        </p>
+      </div>
+    `);
     return;
   }
 
